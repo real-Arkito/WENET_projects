@@ -1,0 +1,1872 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="kml_pharmacy_shiraz" id="kml_pharmacy_shiraz">
+	<SimpleField name="fid" type="float"></SimpleField>
+	<SimpleField name="osm_id" type="string"></SimpleField>
+	<SimpleField name="code" type="int"></SimpleField>
+	<SimpleField name="fclass" type="string"></SimpleField>
+</Schema>
+<Folder><name>kml_pharmacy_shiraz</name>
+  <Placemark id="kml_pharmacy_shiraz.1">
+	<name>(داروخانه دکتر زرگری (اکسین</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">87</SimpleData>
+		<SimpleData name="osm_id">2269243892</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4814502,29.630823</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.2">
+	<name>داروخانه اقبال</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">459</SimpleData>
+		<SimpleData name="osm_id">4225995389</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4935207,29.5967194</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.3">
+	<name>داروخانه دکتر نجیبی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">460</SimpleData>
+		<SimpleData name="osm_id">4227368647</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4838945,29.6066257</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.4">
+	<name>داروخانه شبانه روزی شهرک گلستان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">503</SimpleData>
+		<SimpleData name="osm_id">4290624594</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4105197,29.7524727</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.5">
+	<name>داروخانه شبانه روزی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">539</SimpleData>
+		<SimpleData name="osm_id">4311802289</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5682789,29.5948478</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.6">
+	<name>داروخانه دکتر پیرویان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">562</SimpleData>
+		<SimpleData name="osm_id">4349820315</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4941102,29.6338557</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.7">
+	<name>داروخانه فقیهی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">638</SimpleData>
+		<SimpleData name="osm_id">4411942697</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5358633,29.6295973</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.8">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">653</SimpleData>
+		<SimpleData name="osm_id">4421521496</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5402852,29.5709608</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.9">
+	<name>داروخانه دکتر</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">723</SimpleData>
+		<SimpleData name="osm_id">4487539646</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4855769,29.5966906</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.10">
+	<name>داروخانه رازی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">742</SimpleData>
+		<SimpleData name="osm_id">4513692483</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.576192,29.5791578</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.11">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">762</SimpleData>
+		<SimpleData name="osm_id">4548790348</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4260713,29.755471</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.12">
+	<name>داروخانه حاتم</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">763</SimpleData>
+		<SimpleData name="osm_id">4549017454</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4554448,29.6703565</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.13">
+	<name>داروخانه شبانه‌روزی دکتر پاکشیر</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">764</SimpleData>
+		<SimpleData name="osm_id">4549017455</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4549162,29.6779619</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.14">
+	<name>داروخانه</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">767</SimpleData>
+		<SimpleData name="osm_id">4552517481</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5082481,29.5899899</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.15">
+	<name>داروخانه دکتر نامجویان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">822</SimpleData>
+		<SimpleData name="osm_id">4580791692</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5197584,29.6236583</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.16">
+	<name>داروخانه شبانه روزی امیر</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">850</SimpleData>
+		<SimpleData name="osm_id">4599890207</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5347474,29.5880717</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.17">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">853</SimpleData>
+		<SimpleData name="osm_id">4603663080</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5245412,29.6270676</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.18">
+	<name>داروخانه گلستان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">854</SimpleData>
+		<SimpleData name="osm_id">4603663081</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5242437,29.6275376</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.19">
+	<name>داروخانه پاسکال</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">855</SimpleData>
+		<SimpleData name="osm_id">4603663083</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5242455,29.6267144</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.20">
+	<name>داروخانه دکتر رحمانی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">938</SimpleData>
+		<SimpleData name="osm_id">4715398889</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5118051,29.5997176</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.21">
+	<name>داروخانه</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">981</SimpleData>
+		<SimpleData name="osm_id">4747504522</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5037118,29.604119</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.22">
+	<name>تجهیزات چشم پزشکی پارسیان لنز</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1040</SimpleData>
+		<SimpleData name="osm_id">4802320822</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5203558,29.6283589</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.23">
+	<name>داروخانه دکتر ایزد پناه</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1112</SimpleData>
+		<SimpleData name="osm_id">4940880323</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.526983,29.6280634</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.24">
+	<name>داروخانه دکتر پزشکیان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1113</SimpleData>
+		<SimpleData name="osm_id">4940888823</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5270806,29.628474</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.25">
+	<name>فخفوری</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1125</SimpleData>
+		<SimpleData name="osm_id">4955205622</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5558334,29.5871122</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.26">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1140</SimpleData>
+		<SimpleData name="osm_id">4984588723</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4796938,29.6259858</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.27">
+	<name>داروخانه بنیادی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1153</SimpleData>
+		<SimpleData name="osm_id">4998588221</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5197658,29.6291909</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.28">
+	<name>داروخانه کریستال (جامعی)</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1154</SimpleData>
+		<SimpleData name="osm_id">4998588622</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5199409,29.6294966</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.29">
+	<name>داروخانه سامان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1160</SimpleData>
+		<SimpleData name="osm_id">5005780322</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5939794,29.5882679</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.30">
+	<name>داروخانه شبانه روزی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1187</SimpleData>
+		<SimpleData name="osm_id">5041940264</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4790116,29.6259097</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.31">
+	<name>داروخانه یارمحمودی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1189</SimpleData>
+		<SimpleData name="osm_id">5043034824</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5116307,29.6124892</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.32">
+	<name>داروخانه دکتر ایوب محمودی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1190</SimpleData>
+		<SimpleData name="osm_id">5043034826</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5112471,29.6120328</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.33">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1217</SimpleData>
+		<SimpleData name="osm_id">5087356021</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4780418,29.6306087</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.34">
+	<name>داروخانه پنجم شهریور</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1219</SimpleData>
+		<SimpleData name="osm_id">5090248939</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5783736,29.5809695</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.35">
+	<name>داروخانه ولی عصر</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1244</SimpleData>
+		<SimpleData name="osm_id">5117010527</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5187503,29.6169175</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.36">
+	<name>داروخانه دکتر ویسیان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1246</SimpleData>
+		<SimpleData name="osm_id">5118397926</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.521206,29.6194064</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.37">
+	<name>داروخانه دکتر امامی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1251</SimpleData>
+		<SimpleData name="osm_id">5125158630</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.525245,29.6285416</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.38">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1252</SimpleData>
+		<SimpleData name="osm_id">5125158631</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5257973,29.6282648</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.39">
+	<name>داروخانه دکتر باغبان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1253</SimpleData>
+		<SimpleData name="osm_id">5125180127</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5253991,29.6284449</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.40">
+	<name>داروخانه دکتر فیروزی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1254</SimpleData>
+		<SimpleData name="osm_id">5125180136</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5291853,29.6254727</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.41">
+	<name>داروخانه خیام</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1255</SimpleData>
+		<SimpleData name="osm_id">5125180823</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5286513,29.6195538</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.42">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1256</SimpleData>
+		<SimpleData name="osm_id">5125185124</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5255269,29.6283501</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.43">
+	<name>داروخانه رازی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1407</SimpleData>
+		<SimpleData name="osm_id">5262561127</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.525055,29.6152428</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.44">
+	<name>داروخانه دکتر اکبری</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1408</SimpleData>
+		<SimpleData name="osm_id">5262561140</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5274881,29.6240345</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.45">
+	<name>داروخانه حوران</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1416</SimpleData>
+		<SimpleData name="osm_id">5274796427</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.511894,29.6263702</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.46">
+	<name>داروخانه امین علی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1448</SimpleData>
+		<SimpleData name="osm_id">5335837821</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5214464,29.633365</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.47">
+	<name>داروخانه ویژه</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1449</SimpleData>
+		<SimpleData name="osm_id">5335865121</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5342719,29.6172266</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.48">
+	<name>داروخانه دکتر مظفری</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1530</SimpleData>
+		<SimpleData name="osm_id">5504019195</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4845837,29.5700775</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.49">
+	<name>داروخانه شبانه روزی دکتر عوض زاده</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1531</SimpleData>
+		<SimpleData name="osm_id">5504019196</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4863073,29.5712265</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.50">
+	<name>داروخانه نیک نهاد</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1556</SimpleData>
+		<SimpleData name="osm_id">5570186922</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.56487,29.6262941</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.51">
+	<name>داروخانه شبانه روزی آرش</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1711</SimpleData>
+		<SimpleData name="osm_id">5893531887</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4960708,29.6348613</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.52">
+	<name>داروخانه دکتر نمازی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1712</SimpleData>
+		<SimpleData name="osm_id">5894627785</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4968621,29.6356362</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.53">
+	<name>داروخانه ایران مهر</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1713</SimpleData>
+		<SimpleData name="osm_id">5894947385</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5105987,29.627479</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.54">
+	<name>داروخانه پاستور</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1714</SimpleData>
+		<SimpleData name="osm_id">5894947386</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5105508,29.6258764</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.55">
+	<name>داروخانه دکتر صادق پور</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1719</SimpleData>
+		<SimpleData name="osm_id">5904330585</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.488419,29.6183474</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.56">
+	<name>داروخانه دکتر معتمدی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1794</SimpleData>
+		<SimpleData name="osm_id">6072964087</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4607771,29.6809992</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.57">
+	<name>داروخانه دکتر شریفی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1795</SimpleData>
+		<SimpleData name="osm_id">6072977385</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4722102,29.6880927</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.58">
+	<name>داروخانه شبانه روزی دکتر عابدی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1980</SimpleData>
+		<SimpleData name="osm_id">6415628688</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4589939,29.6797781</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.59">
+	<name>داروخانه دکتر عرب زاده</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">1998</SimpleData>
+		<SimpleData name="osm_id">6432785916</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5426923,29.6173644</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.60">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2029</SimpleData>
+		<SimpleData name="osm_id">6498206411</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5265905,29.5871835</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.61">
+	<name>داروخانه دکتر افشار</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2088</SimpleData>
+		<SimpleData name="osm_id">6647103542</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4577792,29.6489184</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.62">
+	<name>داروخانه شبانه روزی دکتر حامد علی عسکری</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2089</SimpleData>
+		<SimpleData name="osm_id">6647143794</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4570611,29.6516573</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.63">
+	<name>داروخانه دکتر اکرمی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2123</SimpleData>
+		<SimpleData name="osm_id">6757934028</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5245261,29.627919</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.64">
+	<name>داروخانه دکتر اسیری</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2124</SimpleData>
+		<SimpleData name="osm_id">6757934029</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5505479,29.6278361</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.65">
+	<name>داروخانه قصرالدشت</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2125</SimpleData>
+		<SimpleData name="osm_id">6760505571</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4836525,29.6548272</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.66">
+	<name>داروخانه دکتر مهرابی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2126</SimpleData>
+		<SimpleData name="osm_id">6760517985</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4825203,29.6525323</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.67">
+	<name>داروخانه دکتر تمدن</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2127</SimpleData>
+		<SimpleData name="osm_id">6760919507</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5131745,29.6090034</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.68">
+	<name>داروخانه دکتر فیروز بختیاری</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2137</SimpleData>
+		<SimpleData name="osm_id">6782051288</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4625727,29.6389788</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.69">
+	<name>دارو خانه آریا</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2156</SimpleData>
+		<SimpleData name="osm_id">6878522022</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5348361,29.6219507</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.70">
+	<name>داروخانه رخشان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2163</SimpleData>
+		<SimpleData name="osm_id">6916746192</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4507601,29.6833969</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.71">
+	<name>داروخانه شبانه روزی دکتر مصلی نژاد</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2233</SimpleData>
+		<SimpleData name="osm_id">7160955278</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5095555,29.6280923</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.72">
+	<name>داروخانه دکتر کبیری</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2240</SimpleData>
+		<SimpleData name="osm_id">7229035385</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5918651,29.5995189</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.73">
+	<name>داروخانه دکتر اعتمادی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2295</SimpleData>
+		<SimpleData name="osm_id">7541850770</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5220857,29.6276468</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.74">
+	<name>داروخانه دکتر تولایی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2296</SimpleData>
+		<SimpleData name="osm_id">7541894007</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.525936,29.6250751</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.75">
+	<name>داروخانه دکتر محمدی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2297</SimpleData>
+		<SimpleData name="osm_id">7541994210</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5285685,29.6254199</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.76">
+	<name>داروخانه دکتر مریم اعتصامی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2394</SimpleData>
+		<SimpleData name="osm_id">7919683390</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5272936,29.6388106</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.77">
+	<name>داروخانه زاهدی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2508</SimpleData>
+		<SimpleData name="osm_id">8321899053</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5655851,29.6178667</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.78">
+	<name>داروخانه یوسفی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2509</SimpleData>
+		<SimpleData name="osm_id">8321899088</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5634826,29.6195966</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.79">
+	<name>داروخانه دکتر فلاح زاده</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2535</SimpleData>
+		<SimpleData name="osm_id">8502864191</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5761856,29.6090223</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.80">
+	<name>داروخانه دکتر مولودی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2536</SimpleData>
+		<SimpleData name="osm_id">8502893502</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5887438,29.6009629</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.81">
+	<name>داروخانه دکتر باز محمدی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2537</SimpleData>
+		<SimpleData name="osm_id">8502951000</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.6084572,29.575527</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.82">
+	<name>داروخانه درمانگاه شفابخش</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2538</SimpleData>
+		<SimpleData name="osm_id">8502984499</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5975287,29.5592999</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.83">
+	<name>داروخانه شبانه روزی دکتر پوزش</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2539</SimpleData>
+		<SimpleData name="osm_id">8503031824</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5991296,29.5598912</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.84">
+	<name>داروخانه شبانه روزی ساریخانی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2540</SimpleData>
+		<SimpleData name="osm_id">8503056110</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.6007308,29.5597569</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.85">
+	<name>داروخانه ایران پارس</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2640</SimpleData>
+		<SimpleData name="osm_id">8988404779</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5160996,29.5950029</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.86">
+	<name>داروخانه دکتر بذرافشان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2685</SimpleData>
+		<SimpleData name="osm_id">9033029033</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5230552,29.6268503</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.87">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2686</SimpleData>
+		<SimpleData name="osm_id">9033038429</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.522736,29.627671</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.88">
+	<name>داروخانه دکتر سارا مرادی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2720</SimpleData>
+		<SimpleData name="osm_id">9117210307</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5268046,29.6251998</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.89">
+	<name>داروخانه دکتر طباطبائی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2721</SimpleData>
+		<SimpleData name="osm_id">9117210316</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5257112,29.6273224</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.90">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2750</SimpleData>
+		<SimpleData name="osm_id">9180531175</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5235465,29.5894195</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.91">
+	<name>داروخانه المانی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2755</SimpleData>
+		<SimpleData name="osm_id">9193272639</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5253938,29.6017457</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.92">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2758</SimpleData>
+		<SimpleData name="osm_id">9196939062</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5273514,29.6218556</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.93">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2760</SimpleData>
+		<SimpleData name="osm_id">9208184425</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.510789,29.6244831</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.94">
+	<name>داروخانه دکتر غریبی نصر اباد</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2764</SimpleData>
+		<SimpleData name="osm_id">9230685460</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5147327,29.6159772</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.95">
+	<name>داروخانه دکتر مهسا زارع</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2781</SimpleData>
+		<SimpleData name="osm_id">9327656249</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5224265,29.627239</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.96">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2782</SimpleData>
+		<SimpleData name="osm_id">9327656250</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5224788,29.627246</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.97">
+	<name>داروخانه دانش‌آموز</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2808</SimpleData>
+		<SimpleData name="osm_id">9399221051</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5010627,29.6247761</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.98">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2822</SimpleData>
+		<SimpleData name="osm_id">9442079201</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5204538,29.6245806</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.99">
+	<name>داروخانه مهر</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2843</SimpleData>
+		<SimpleData name="osm_id">9524567631</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4972073,29.6292231</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.100">
+	<name>داروخانه دکتر معین ازاد</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2844</SimpleData>
+		<SimpleData name="osm_id">9527553967</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5048106,29.6268287</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.101">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2874</SimpleData>
+		<SimpleData name="osm_id">9651837334</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5289126,29.6256555</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.102">
+	<name>داروخانه دکتر محمد زمانی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2878</SimpleData>
+		<SimpleData name="osm_id">9658726143</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5261571,29.6249944</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.103">
+	<name>داروخانه دکتر بام فرهناک</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2910</SimpleData>
+		<SimpleData name="osm_id">9795094920</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5286397,29.6256676</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.104">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">2961</SimpleData>
+		<SimpleData name="osm_id">9996535636</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5193455,29.6044007</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.105">
+	<name>داروخانه دکتر اشرافی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3047</SimpleData>
+		<SimpleData name="osm_id">10269140778</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5714275,29.5737801</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.106">
+	<name>داروخانه سینا</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3200</SimpleData>
+		<SimpleData name="osm_id">10916009360</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4975207,29.5802753</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.107">
+	<name>داروخانه دکتر استوان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3201</SimpleData>
+		<SimpleData name="osm_id">10916009387</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.501029,29.5853288</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.108">
+	<name>داروخانه دکتر محمدصادقی بوگر</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3213</SimpleData>
+		<SimpleData name="osm_id">10943685753</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.470334,29.5926002</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.109">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3218</SimpleData>
+		<SimpleData name="osm_id">10960087123</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5091961,29.5949561</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.110">
+	<name>داروخانه دکتر پرنیان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3219</SimpleData>
+		<SimpleData name="osm_id">10960087124</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5066618,29.600442</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.111">
+	<name>داروخانه روزبهان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3223</SimpleData>
+		<SimpleData name="osm_id">10969217331</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5512088,29.6078351</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.112">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3227</SimpleData>
+		<SimpleData name="osm_id">10975037318</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.463045,29.6815792</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.113">
+	<name>داروخانه دکتر کلانتری</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3240</SimpleData>
+		<SimpleData name="osm_id">11007925389</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4979306,29.5888806</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.114">
+	<name>داروخانه دکتر شعبانپور</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3241</SimpleData>
+		<SimpleData name="osm_id">11012257105</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4897841,29.5977197</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.115">
+	<name>داروخانه دکتر مریم مشکین قلم</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3246</SimpleData>
+		<SimpleData name="osm_id">11025842893</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5294054,29.6212744</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.116">
+	<name>داروخانه دکتر ایزدی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3247</SimpleData>
+		<SimpleData name="osm_id">11025842895</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5269308,29.6175919</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.117">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3254</SimpleData>
+		<SimpleData name="osm_id">11037022929</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5415013,29.6369575</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.118">
+	<name>داروخانه خضرا دکتر علمری</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3256</SimpleData>
+		<SimpleData name="osm_id">11039595633</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4917413,29.6333542</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.119">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3257</SimpleData>
+		<SimpleData name="osm_id">11042175606</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5204313,29.6290371</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.120">
+	<name>داروخانه دکتر ثابت عهد</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3276</SimpleData>
+		<SimpleData name="osm_id">11090954223</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5118321,29.5952136</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.121">
+	<name>داروخانه دکتر دهقانی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3277</SimpleData>
+		<SimpleData name="osm_id">11090954225</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5103374,29.5956242</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.122">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3291</SimpleData>
+		<SimpleData name="osm_id">11125071100</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5295364,29.6062899</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.123">
+	<name>داروخانه دکتر خانی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3292</SimpleData>
+		<SimpleData name="osm_id">11129787897</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5234114,29.6137457</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.124">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3293</SimpleData>
+		<SimpleData name="osm_id">11129787902</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5182509,29.6067405</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.125">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3301</SimpleData>
+		<SimpleData name="osm_id">11182900917</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5237393,29.6066288</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.126">
+	<name>داروخانه شبانه روزی دکتر صمدی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3302</SimpleData>
+		<SimpleData name="osm_id">11182900920</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5209206,29.6303047</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.127">
+	<name>داروخانه دکتر نیلوفر نیکاقبالی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3303</SimpleData>
+		<SimpleData name="osm_id">11182900928</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5205908,29.6032217</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.128">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3304</SimpleData>
+		<SimpleData name="osm_id">11182900929</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5243261,29.623623</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.129">
+	<name>داروخانه دکتر پارسائی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3328</SimpleData>
+		<SimpleData name="osm_id">11238695305</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4797405,29.5753822</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.130">
+	<name>داروخانه مسیحا</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3330</SimpleData>
+		<SimpleData name="osm_id">11245609440</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4859286,29.5707761</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.131">
+	<name>داروخانه دکتر علی پور</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3381</SimpleData>
+		<SimpleData name="osm_id">11286244930</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5263656,29.6258343</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.132">
+	<name>داروخانه دکتر اصلان نژاد</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3385</SimpleData>
+		<SimpleData name="osm_id">11293045221</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5029052,29.566768</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.133">
+	<name>داروخانه دکتر افشار</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3386</SimpleData>
+		<SimpleData name="osm_id">11293045222</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5027048,29.5668493</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.134">
+	<name>داروخانه فارمد</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3408</SimpleData>
+		<SimpleData name="osm_id">11339281766</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5312889,29.6230573</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.135">
+	<name>داروخانه دکتر حسین دوست</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3410</SimpleData>
+		<SimpleData name="osm_id">11341347026</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5295575,29.6214677</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.136">
+	<name>داروخانه بیمارستان ایران</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3425</SimpleData>
+		<SimpleData name="osm_id">11375447597</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5308356,29.619055</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.137">
+	<name>داروخانه دکتر دانش</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3440</SimpleData>
+		<SimpleData name="osm_id">11435126363</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5011048,29.616318</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.138">
+	<name>داروخانه دکتر ولی زاده</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3473</SimpleData>
+		<SimpleData name="osm_id">11543938547</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4678251,29.6362943</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.139">
+	<name>داروخانه دکتر ابراهیم دهقانی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3484</SimpleData>
+		<SimpleData name="osm_id">11586909369</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5182674,29.634239</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.140">
+	<name>داروخانه دکتر بیژنی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3503</SimpleData>
+		<SimpleData name="osm_id">11654518455</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5088213,29.6297419</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.141">
+	<name>داروخانه دکتر مهربانیان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3514</SimpleData>
+		<SimpleData name="osm_id">11703600614</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4927428,29.6467754</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.142">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3521</SimpleData>
+		<SimpleData name="osm_id">11742256391</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5317048,29.6090264</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.143">
+	<name>داروخانه میرداماد</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3523</SimpleData>
+		<SimpleData name="osm_id">11746644709</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5068465,29.5815849</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.144">
+	<name>داروخانه دکتر قاسم زاده</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3526</SimpleData>
+		<SimpleData name="osm_id">11751489031</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5508128,29.6292492</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.145">
+	<name>داروخانه دکتر قهرمانی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3530</SimpleData>
+		<SimpleData name="osm_id">11753335263</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.3925093,29.8245779</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.146">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3531</SimpleData>
+		<SimpleData name="osm_id">11753367009</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5147915,29.6204154</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.147">
+	<name>داروخانه بابک</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3571</SimpleData>
+		<SimpleData name="osm_id">11920495039</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5214639,29.6203222</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.148">
+	<name>داروخانه کوثر دکتر راوری</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3578</SimpleData>
+		<SimpleData name="osm_id">11938085162</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.469248,29.6843355</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.149">
+	<name>داروخانه دکتر رضا توفیقی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3593</SimpleData>
+		<SimpleData name="osm_id">11998923009</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4584843,29.679583</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.150">
+	<name>داروخانه شبانه روزی دکتر دانیالی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3594</SimpleData>
+		<SimpleData name="osm_id">11999385275</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4565907,29.6787411</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.151">
+	<name>داروخانه دکتر زنگویی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3605</SimpleData>
+		<SimpleData name="osm_id">12034048968</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5080113,29.6279793</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.152">
+	<name>داروخانه دکتر تمدن</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3608</SimpleData>
+		<SimpleData name="osm_id">12037820617</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4940316,29.6328229</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.153">
+	<name>داروخانه شبانه روزی میلاد</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3615</SimpleData>
+		<SimpleData name="osm_id">12056105666</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4732526,29.6412704</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.154">
+	<name>داروخانه دکتر محمدى</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3617</SimpleData>
+		<SimpleData name="osm_id">12059913248</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4999124,29.6367442</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.155">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3619</SimpleData>
+		<SimpleData name="osm_id">12064525423</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5152432,29.6250214</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.156">
+	<name>داروخانه دکتر قانونی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3620</SimpleData>
+		<SimpleData name="osm_id">12066254213</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5553456,29.6266165</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.157">
+	<name>داروخانه باصری</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3622</SimpleData>
+		<SimpleData name="osm_id">12078362228</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.518079,29.6261455</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.158">
+	<name>داروخانه دکتر مهسا کوشا</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3623</SimpleData>
+		<SimpleData name="osm_id">12078362360</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5200611,29.6290214</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.159">
+	<name>داروخانه شبانه روزی لایف‌پالس</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3628</SimpleData>
+		<SimpleData name="osm_id">12081456778</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4776889,29.6362535</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.160">
+	<name>داروخانه دکتر مباشر</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3637</SimpleData>
+		<SimpleData name="osm_id">12106710405</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5374191,29.6314736</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.161">
+	<name>داروخانه دکتر اجتهادی (ساسان)</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3638</SimpleData>
+		<SimpleData name="osm_id">12108657825</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5390485,29.6326084</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.162">
+	<name>داروخانه دکتر وحید نیک اقبال</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3661</SimpleData>
+		<SimpleData name="osm_id">12191554928</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5149028,29.6159328</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.163">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3665</SimpleData>
+		<SimpleData name="osm_id">12197631435</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5208779,29.6341996</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.164">
+	<name>داروخانه دکتر پرهیزگار</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3669</SimpleData>
+		<SimpleData name="osm_id">12209503428</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5255275,29.6247932</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.165">
+	<name>داروخانه آبادیس</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3684</SimpleData>
+		<SimpleData name="osm_id">12291619529</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4511713,29.6829357</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.166">
+	<name>داروخانه دکتر شیدا موسوی پور</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3697</SimpleData>
+		<SimpleData name="osm_id">12350483216</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4831934,29.6296427</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.167">
+	<name>داروخانه دکتر سپیده حیدری</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3714</SimpleData>
+		<SimpleData name="osm_id">12407650002</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5217348,29.6332006</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.168">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3723</SimpleData>
+		<SimpleData name="osm_id">12441960522</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5435492,29.6112539</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.169">
+	<name>داروخانه دکتر موسوی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3735</SimpleData>
+		<SimpleData name="osm_id">12466440382</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4567764,29.6601019</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.170">
+	<name>داروخانه دکتر شفیعی و دکتر مناجاتی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3753</SimpleData>
+		<SimpleData name="osm_id">12497883212</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5345613,29.6069538</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.171">
+	<name>داروخانه دکتر امیر زدگانی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3754</SimpleData>
+		<SimpleData name="osm_id">12497883220</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5374412,29.6165444</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.172">
+	<name>داروخانه دکتر مهرآور</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3789</SimpleData>
+		<SimpleData name="osm_id">12599427075</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4967826,29.6168889</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.173">
+	<name>داروخانه دکتر شایان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3805</SimpleData>
+		<SimpleData name="osm_id">12648339786</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5201189,29.6291189</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.174">
+	<name>داروخانه دکتر سارا شاه حسینی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3884</SimpleData>
+		<SimpleData name="osm_id">12901348918</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4406917,29.776926</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.175">
+	<name>Dr Sabet Pharmacy</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3915</SimpleData>
+		<SimpleData name="osm_id">13026098501</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5606331,29.6097684</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.176">
+	<name>داروخانه دکتر لرحقیقی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3960</SimpleData>
+		<SimpleData name="osm_id">13151167723</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5216245,29.6329913</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.177">
+	<name>داروخانه دکتر نامداریان</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3985</SimpleData>
+		<SimpleData name="osm_id">13273863837</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5055814,29.5780953</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.178">
+	<name>داروخانه دکتر ثمر آزادی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">3993</SimpleData>
+		<SimpleData name="osm_id">13290442466</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4820297,29.6660127</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.179">
+	<name>داروخانه دکتر صحرائی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">4030</SimpleData>
+		<SimpleData name="osm_id">13356549768</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5209305,29.6342464</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.180">
+	<name>داروخانه دکتر الهه صادقی</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">4054</SimpleData>
+		<SimpleData name="osm_id">13511314604</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5204124,29.6292286</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.181">
+	<name>داروخانه شبانه روزی دکتر رضوی پور</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">4055</SimpleData>
+		<SimpleData name="osm_id">13511344729</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5029907,29.6378517</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.182">
+	<name>داروخانه دکتر طلوع</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">4081</SimpleData>
+		<SimpleData name="osm_id">13848602551</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4796503,29.5958299</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.183">
+	<name>Takht-e Tavoos Pharmacy</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">4092</SimpleData>
+		<SimpleData name="osm_id">13898151314</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5459298,29.6288949</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.184">
+	<name>داروخانه شبانه روزی مادر</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">4134</SimpleData>
+		<SimpleData name="osm_id">14028744830</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5210328,29.6303457</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.185">
+	<name>Dr. Shaygani Pharmacy</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">4139</SimpleData>
+		<SimpleData name="osm_id">14056108214</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5275166,29.6218644</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.186">
+	<name>داروخانه نوین ایران</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">4150</SimpleData>
+		<SimpleData name="osm_id">14133897501</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5118617,29.63559</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.187">
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">4185</SimpleData>
+		<SimpleData name="osm_id">14284982802</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.4597578,29.6924969</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.188">
+	<name>داروخانه دکتر کوه پیما</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">4188</SimpleData>
+		<SimpleData name="osm_id">14298761010</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.5229449,29.6265252</coordinates></Point>
+  </Placemark>
+  <Placemark id="kml_pharmacy_shiraz.189">
+	<name>Dr Namjooyan Pharmacy</name>
+	<ExtendedData><SchemaData schemaUrl="#kml_pharmacy_shiraz">
+		<SimpleData name="fid">4207</SimpleData>
+		<SimpleData name="osm_id">14349888979</SimpleData>
+		<SimpleData name="code">2101</SimpleData>
+		<SimpleData name="fclass">pharmacy</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>52.519759,29.6236694</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>
