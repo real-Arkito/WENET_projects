@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auth Web API Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 32px 16px;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 24px;
+            color: #1f2937;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+        .card h2 {
+            margin-top: 0;
+            font-size: 18px;
+            color: #111827;
+        }
+        label {
+            display: block;
+            margin-top: 12px;
+            font-size: 13px;
+            color: #374151;
+        }
+        input {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 8px 10px;
+            margin-top: 4px;
+            border: 1px solid #d1d5db;
+            border-radius: 5px;
+        }
+        button {
+            width: 100%;
+            margin-top: 16px;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            background: #2563eb;
+            color: #ffffff;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #1d4ed8;
+        }
+        .result-box {
+            margin-top: 24px;
+            background: #111827;
+            color: #f9fafb;
+            padding: 16px;
+            border-radius: 8px;
+        }
+        .status-line {
+            font-size: 13px;
+            margin-bottom: 8px;
+            color: #93c5fd;
+        }
+        pre {
+            margin: 0;
+            white-space: pre-wrap;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Login &amp; Register Web API (POST)</h1>
+
+        <div class="grid">
+            <div class="card">
+                <h2>Login</h2>
+                <form id="loginForm">
+                    <label for="loginUsername">Username</label>
+                    <input type="text" id="loginUsername" required>
+
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required>
+
+                    <button type="submit">Send POST /api/login/</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h2>Register</h2>
+                <form id="registerForm">
+                    <label for="regFullName">Full Name</label>
+                    <input type="text" id="regFullName" required>
+
+                    <label for="regUsername">Username</label>
+                    <input type="text" id="regUsername" required>
+
+                    <label for="regPassword">Password</label>
+                    <input type="password" id="regPassword" required>
+
+                    <button type="submit">Send POST /api/register/</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="result-box">
+            <div class="status-line" id="statusLine">HTTP Status: -</div>
+            <pre id="responseOutput">Submit a form to see the JSON response here.</pre>
+        </div>
+    </div>
+
+    <script>
+        const statusLine = document.getElementById("statusLine");
+        const responseOutput = document.getElementById("responseOutput");
+
+        async function sendPostRequest(url, payload) {
+            try {
+                const response = await fetch(url, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(payload)
+                });
+                const data = await response.json();
+                statusLine.textContent = "HTTP Status: " + response.status + " (" + url + ")";
+                responseOutput.textContent = JSON.stringify(data, null, 2);
+            } catch (error) {
+                statusLine.textContent = "Request Failed";
+                responseOutput.textContent = error.message;
+            }
+        }
+
+        document.getElementById("loginForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+            sendPostRequest("/api/login/", {
+                username: document.getElementById("loginUsername").value,
+                password: document.getElementById("loginPassword").value
+            });
+        });
+
+        document.getElementById("registerForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+            sendPostRequest("/api/register/", {
+                full_name: document.getElementById("regFullName").value,
+                username: document.getElementById("regUsername").value,
+                password: document.getElementById("regPassword").value
+            });
+        });
+    </script>
+</body>
+</html>
