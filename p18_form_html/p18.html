@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distance Calculator</title>
+    <script src="p18.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Distance Calculator</h1>
+
+        <form id="distanceForm">
+
+            <label for="x1">Point 1 - X:</label>
+            <input type="number" id="x1" name="x1" step="any" required>
+
+            <label for="y1">Point 1 - Y:</label>
+            <input type="number" id="y1" name="y1" step="any" required>
+
+            <label for="x2">Point 2 - X:</label>
+            <input type="number" id="x2" name="x2" step="any" required>
+
+            <label for="y2">Point 2 - Y:</label>
+            <input type="number" id="y2" name="y2" step="any" required>
+
+            <button type="submit">Calculate Distance</button>
+
+        </form>
+
+        <div id="resultSection">
+            <h2>JSON Response</h2>
+            <pre id="output">The server response will appear here...</pre>
+        </div>
+
+    </div>
+
+</body>
+</html>
